@@ -6,6 +6,10 @@
 
 A visually stunning, real-time N-Body gravity simulation built entirely from scratch using core Java (Swing/AWT). It simulates Newtonian physics where hundreds of particles interact with a central black hole, featuring dynamic mass, velocity-based heatmaps, and optical illusions for motion blur.
 
+## 🚀 Galactic Showcase
+
+![Simulation Demo](OrbitalChaosGif.gif)
+
 ## ✨ Key Features & Physics Mechanics
 
 - **Newtonian Gravity Engine:** Implements the Universal Law of Gravitation mathematically from scratch using custom 2D Vectors. Force is calculated based on distance and applied to particle acceleration.
